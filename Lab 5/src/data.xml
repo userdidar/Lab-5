@@ -1,0 +1,23 @@
+<!-- data.xml -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<persons>  <!-- <-- ДОЛЖЕН БЫТЬ persons, НЕ person! -->
+    <person>
+        <id>1</id>
+        <name>Иван Петров</name>
+        <coordinates>
+            <x>10</x>
+            <y>20</y>
+        </coordinates>
+        <creationDate>2024-01-01T12:00:00+03:00</creationDate>
+        <height>175</height>
+        <eyeColor>GREEN</eyeColor>
+        <hairColor>YELLOW</hairColor>
+        <nationality>RUSSIA</nationality>
+        <location>
+            <x>55.5</x>
+            <y>37.7</y>
+            <z>100</z>
+        </location>
+    </person>
+</persons>  <!-- <-- ЗАКРЫВАЮЩИЙ ТЕГ persons -->
